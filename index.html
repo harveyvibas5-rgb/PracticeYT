@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube-like Homepage</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to content link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header>
+        <div class="header-left">
+            <!-- Hamburger menu -->
+            <button class="hamburger" aria-label="Toggle sidebar" onclick="toggleSidebar()">☰</button>
+            <!-- Logo with country code -->
+            <div class="logo">Harvey Vibas YouTube <span class="country-code">PH</span></div>
+        </div>
+        <div class="header-center">
+            <!-- Search form -->
+            <form class="search-form">
+                <input type="search" placeholder="Search" aria-label="Search videos">
+                <button type="submit" aria-label="Submit search">🔍</button>
+                <button type="button" aria-label="Voice search">🎤</button>
+            </form>
+        </div>
+        <div class="header-right">
+            <!-- Create button -->
+            <button class="create-btn" aria-label="Create">+</button>
+            <!-- Notifications bell -->
+            <button class="notifications-btn" aria-label="Notifications">🔔</button>
+            <!-- User profile icon -->
+            <button class="profile-btn" aria-label="User menu">
+                <img src="https://via.placeholder.com/32x32/ccc/000?text=U" alt="User avatar">
+            </button>
+        </div>
+    </header>
+
+    <!-- Navigation chips -->
+    <section class="chips" aria-label="Category filters">
+        <button class="chip active" data-category="all">All</button>
+        <button class="chip" data-category="javascript">JavaScript</button>
+        <button class="chip" data-category="creepypasta">Creepypasta</button>
+        <button class="chip" data-category="podcasts">Podcasts</button>
+        <button class="chip" data-category="scooter">Scooter</button>
+        <button class="chip" data-category="motorvlogs">Motorvlogs</button>
+        <button class="chip" data-category="music">Music</button>
+        <button class="chip" data-category="java">Java</button>
+        <button class="chip" data-category="ai">AI</button>
+        <button class="chip" data-category="gaming">Gaming</button>
+        <button class="chip" data-category="pinoy">Pinoy</button>
+        <button class="chip" data-category="engines">Engines</button>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <nav>
+            <ul>
+                <li><a href="#" aria-current="page"><span class="icon">🏠</span> Home</a></li>
+                <li><a href="#"><span class="icon">▶️</span> Shorts</a></li>
+                <li><a href="#"><span class="icon">📺</span> Subscriptions</a></li>
+                <li><a href="#"><span class="icon">👤</span> You</a></li>
+                <li><a href="#"><span class="icon">⬇️</span> Downloads</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main id="main-content">
+        <!-- Video grid -->
+        <section class="video-grid" aria-label="Video recommendations">
+            <!-- Video card 1 -->
+            <article class="video-card" data-category="javascript">
+                <div class="thumbnail">
+                    <img src="https://wallpapers-clan.com/wp-content/uploads/2024/04/hxh-killua-dark-blue-desktop-wallpaper-preview.jpg" alt="Thumbnail for video: Man selling MacBooks at tech market">
+                    <span class="duration">10:45</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Killua</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>1.2M views</span>
+                        <span>2 days ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+
+            <!-- Video card 2 -->
+            <article class="video-card" data-category="creepypasta">
+                <div class="thumbnail">
+                    <img src="https://wallpaperaccess.com/full/10684286.png" alt="Thumbnail for video: Horror-story video">
+                    <span class="duration">15:20</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Itachi</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>500K views</span>
+                        <span>1 hour ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+
+            <!-- Video card 3 -->
+            <article class="video-card" data-category="podcasts">
+                <div class="thumbnail">
+                    <img src="https://motionbgs.com/media/5096/kakashi-hatake-naruto.jpg" alt="Thumbnail for video: News clip showing person in interview">
+                    <span class="duration">8:30</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Kakashi</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>800K views</span>
+                        <span>5 days ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+
+            <!-- Video card 4 -->
+            <article class="video-card" data-category="pinoy">
+                <div class="thumbnail">
+                    <img src="https://images.hdqwalls.com/wallpapers/gon-freecss-from-hunter-1f.jpg" alt="Thumbnail for video: Call-center story">
+                    <span class="duration">12:15</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Gon</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>2M views</span>
+                        <span>1 week ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+
+            <!-- Video card 5 -->
+            <article class="video-card" data-category="gaming">
+                <div class="thumbnail">
+                    <img src="https://wallpapers-clan.com/wp-content/uploads/2024/12/naruto-sasuke-final-battle-sharingan-desktop-wallpaper-preview.jpg" alt="Thumbnail for video: Coin-related video">
+                    <span class="duration">7:50</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Naruto and Sasuke Team up</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>300K views</span>
+                        <span>3 hours ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+
+            <!-- Video card 6 -->
+            <article class="video-card" data-category="music">
+                <div class="thumbnail">
+                    <img src="https://th.bing.com/th/id/R.c8012ba347730d2da162f05335105cd4?rik=GmNxEv1Px2Eh9w&riu=http%3a%2f%2fwallup.net%2fwp-content%2fuploads%2f2015%2f12%2f66185-Naruto_Shippuuden-anime-Uchiha_Obito-Uchiha_Madara.jpg&ehk=Z%2bDVyljusF9UA2CnViGUhdUoK4DSu%2bcadm6NX%2biQbDA%3d&risl=&pid=ImgRaw&r=0" alt="Thumbnail for video: Sample music video">
+                    <span class="duration">4:22</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Obito and Madara Team up</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>1.5M views</span>
+                        <span>4 days ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="podcasts">
+                <div class="thumbnail">
+                    <img src="https://motionbgs.com/media/5096/kakashi-hatake-naruto.jpg" alt="Thumbnail for video: News clip showing person in interview">
+                    <span class="duration">8:30</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Kakashi</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>800K views</span>
+                        <span>5 days ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="podcasts">
+                <div class="thumbnail">
+                    <img src="https://motionbgs.com/media/5096/kakashi-hatake-naruto.jpg" alt="Thumbnail for video: News clip showing person in interview">
+                    <span class="duration">8:30</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Kakashi</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>800K views</span>
+                        <span>5 days ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="podcasts">
+                <div class="thumbnail">
+                    <img src="https://motionbgs.com/media/5096/kakashi-hatake-naruto.jpg" alt="Thumbnail for video: News clip showing person in interview">
+                    <span class="duration">8:30</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Kakashi</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>800K views</span>
+                        <span>5 days ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="podcasts">
+                <div class="thumbnail">
+                    <img src="https://motionbgs.com/media/5096/kakashi-hatake-naruto.jpg" alt="Thumbnail for video: News clip showing person in interview">
+                    <span class="duration">8:30</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Kakashi</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>800K views</span>
+                        <span>5 days ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="podcasts">
+                <div class="thumbnail">
+                    <img src="https://motionbgs.com/media/5096/kakashi-hatake-naruto.jpg" alt="Thumbnail for video: News clip showing person in interview">
+                    <span class="duration">8:30</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Kakashi</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>800K views</span>
+                        <span>5 days ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="engines">
+                <div class="thumbnail">
+                    <img src="https://motionbgs.com/media/5096/kakashi-hatake-naruto.jpg" alt="Thumbnail for video: News clip showing person in interview">
+                    <span class="duration">8:30</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Kakashi</h3>
+                    <p class="channel-name">Harvey Vibas</p>
+                    <div class="metadata">
+                        <span>800K views</span>
+                        <span>5 days ago</span>
+                    </div>
+                    <button class="menu-btn" aria-label="Video options">⋮</button>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
